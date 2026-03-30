@@ -1,0 +1,7 @@
+_pycache__/
+*.pyc
+venv/
+artifacts/*.xlsx
+.DS_Store
+.idea/
+.vscode/
